@@ -1,0 +1,10 @@
+{
+  "name": "animal-rescue",
+  "version": "1.0.0",
+  "private": true,
+  "main":"index.js",
+  "scripts":{"start":"expo start","android":"expo start --android","web":"expo start --web","test":"node --test game.test.cjs","build:web":"expo export --platform web"},
+  "dependencies":{
+    "expo":"~58.1.4","react":"19.3.0","react-native":"0.88.2","react-dom":"19.3.0","react-native-web":"~0.21.4","redux":"file:vendor/redux"
+  }
+}

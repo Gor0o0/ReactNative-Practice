@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+dist/
+dist-*/
+*.log
+.env
+.env.*
+!.env.example
+__pycache__/
+!game/vendor/redux/dist/
+!game/vendor/redux/dist/**

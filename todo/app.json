@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "My Tasks",
+    "slug": "rn-todo-tutorial",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": { "package": "com.goro.rntodotutorial" },
+    "ios": { "bundleIdentifier": "com.goro.rntodotutorial" }
+  }
+}

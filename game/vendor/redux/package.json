@@ -1,0 +1,1 @@
+{"name":"redux","version":"5.0.1","description":"Redux upstream source v5.0.1, vendored for offline installation","license":"MIT","main":"dist/index.js","repository":{"type":"git","url":"https://github.com/reduxjs/redux.git"}}
